@@ -1,0 +1,17 @@
+{
+  "name": "uxd-search-filter-faceted-ux",
+  "displayName": "Fast Faceted Search, Applied Filter Chips, and Zero-Result Recovery (Thiết kế tìm kiếm đa diện nhanh, thẻ lọc đang chọn và phục hồi khi không có kết quả)",
+  "version": "1.0.0",
+  "author": {
+    "name": "Vietnam Enterprise Community Development Co., Ltd. (VBC)",
+    "url": "https://github.com/vbc-official"
+  },
+  "repository": "https://github.com/vbc-official/uxd-search-filter-faceted-ux",
+  "homepage": "https://github.com/vbc-official",
+  "description": "Fast Faceted Search, Applied Filter Chips, and Zero-Result Recovery | Thiết kế tìm kiếm đa diện nhanh, thẻ lọc đang chọn và phục hồi khi không có kết quả - Thiết kế trải nghiệm tìm",
+  "logo": "assets/icon.svg",
+  "suggestedPrompts": [
+    "Apply uxd-search-filter-faceted-ux (Thiết kế tìm kiếm đa diện nhanh, thẻ lọc đang chọn và phục hồi khi không có kết quả) to my current task",
+    "Validate inputs and checklist for uxd-search-filter-faceted-ux"
+  ]
+}
